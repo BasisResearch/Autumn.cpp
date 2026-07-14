@@ -3,7 +3,7 @@
 
 C++ implementation of the [Autumn](https://doi.org/10.1145/3571249) DSL interpreter. Builds to a native binary, a Python extension module (`mara-autumn-cpp` wheel via pybind11), a WebAssembly bundle, and a Julia binding.
 
-![Example Programs: Particles, Magnets, and Space Invader](assets/examples_small.gif)
+![20 AutumnBench environments running in the interpreter](assets/autumnbench_showcase.gif)
 
 ## Using a pre-built release
 
